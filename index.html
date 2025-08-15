@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="id">
+    <!-- TOP NAVBAR -->
+<!-- TOP NAVBAR: desktop + mobile -->
+<header class="topbar" data-topbar>
+  <div class="container topbar__inner">
+    <!-- Logo -->
+    <a href="#" class="brandlogo" aria-label="CV Aditya Teknik">
+      <span class="cv">CV</span> <span class="highlight">Aditya</span><span class="dark">Teknik</span>
+    </a>
+
+    <!-- Tombol hamburger (muncul di mobile) -->
+    <button class="nav-toggle" aria-expanded="false" aria-controls="mainnav" aria-label="Buka menu">
+      <span class="nav-toggle__bar"></span>
+      <span class="nav-toggle__bar"></span>
+      <span class="nav-toggle__bar"></span>
+    </button>
+
+    <!-- Menu -->
+    <nav id="mainnav" class="mainnav" aria-label="Navigasi utama">
+      <a href="#layanan">Layanan</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#testimoni">Testimoni</a>
+      <a href="#kontak">Kontak</a>
+
+      <!-- CTA cadangan untuk mobile -->
+      <a class="btn btn--primary btn--sm cta-mobile" href="https://wa.me/6281234567890">
+        Hubungi Kami
+      </a>
+    </nav>
+
+    <div class="kebab">
+      </button>
+      <div id="kebabMenu" class="kebab-menu" role="menu" hidden>
+        <a role="menuitem" href="#layanan">Layanan</a>
+        <a role="menuitem" href="#kontak">Kontak</a>
+        <a role="menuitem" href="https://wa.me/6281234567890" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+
+    <!-- CTA kanan (hanya desktop) -->
+    <a class="btn btn--primary btn--sm cta-desktop" href="https://wa.me/6281234567890">
+      Hubungi Kami
+    </a>
+  </div>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />    
+</header>
+
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV Aditya Teknik</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero" role="banner" aria-label="CV Aditya Teknik">
+    <div class="hero__container">
+      <div class="hero__content">
+        <h1 class="hero__title">
+          <span class="brand">CV Aditya</span><br />Teknik
+        </h1>
+        <p class="hero__lead">
+          Spesialis service AC, kulkas, freezer, mesin cuci, microwave dan
+          elektronik rumah tangga. Teknisi bersertifikat dengan garansi resmi.
+        </p>
+
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="https://wa.me/6282129837460">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16.5a4.5 4.5 0 0 1-4.5 4.5h-.9a9.9 9.9 0 0 1-8.62-5.14L3 21l1.2-3a10 10 0 1 1 17.1-1.5z" fill="currentColor"/></svg>
+            Hubungi Sekarang
+          </a>
+          <a class="btn btn--ghost" href="#kontak">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a4 4 0 0 1-4 4H8l-5 4V5a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            Konsultasi Gratis
+          </a>
+        </div>
+
+        <ul class="hero__badges" aria-label="Keunggulan">
+          <li class="badge">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l6-6 4 4 8-8" stroke="currentColor" stroke-width="2" fill="none"/><circle cx="20" cy="3" r="2" fill="currentColor"/></svg>
+            Area Jabodetabek
+          </li>
+          <li class="badge">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+            Layanan 24/7
+          </li>
+          <li class="badge">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l3 3 7-7" stroke="currentColor" stroke-width="2" fill="none"/><rect x="3" y="3" width="18" height="18" rx="4" ry="4" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+            Garansi Resmi
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- LAYANAN KAMI -->
+<section id="layanan" class="section services" aria-labelledby="judul-layanan">
+  <div class="container">
+    <h2 id="judul-layanan" class="section__title">Layanan Kami</h2>
+    <p class="section__lead">
+      Kami menyediakan layanan perbaikan profesional untuk berbagai jenis
+      perangkat elektronik
+    </p>
+
+    <div class="service-grid">
+      <!-- ========== CARD: AC ========== -->
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          <!-- ikon pipa/AC -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 7h16a2 2 0 0 1 2 2v2H2V9a2 2 0 0 1 2-2z"/>
+            <path d="M6 13v3a3 3 0 0 0 6 0v-3"/>
+            <path d="M12 13v3a3 3 0 0 0 6 0v-3"/>
+          </svg>
+        </div>
+        <h3>Service AC</h3>
+        <p class="muted">Perbaikan dan maintenance AC split, window, central semua merek</p>
+        <ul class="service-list">
+          <li><span class="dot"></span>Cuci AC</li>
+          <li><span class="dot"></span>Isi Freon</li>
+          <li><span class="dot"></span>Ganti Kompressor</li>
+          <li><span class="dot"></span>Service PCB</li>
+        </ul>
+        <a class="btn btn--paper" href="https://wa.me/6282129837460">Konsultasi Sekarang</a>
+      </article>
+
+      <!-- ========== CARD: Kulkas ========== -->
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="6" width="18" height="14" rx="2"/>
+            <path d="M7 6V4a5 5 0 0 1 10 0v2M12 12v3"/>
+          </svg>
+        </div>
+        <h3>Service Kulkas</h3>
+        <p class="muted">Servis kulkas 1 pintu, 2 pintu, side by side semua merek</p>
+        <ul class="service-list">
+          <li><span class="dot"></span>Ganti Kompressor</li>
+          <li><span class="dot"></span>Service Thermostat</li>
+          <li><span class="dot"></span>Perbaikan Evaporator</li>
+          <li><span class="dot"></span>Ganti Freon</li>
+        </ul>
+        <a class="btn btn--paper" href="https://wa.me/6282129837460">Konsultasi Sekarang</a>
+      </article>
+
+      <!-- ========== CARD: Freezer ========== -->
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          <!-- ikon salju -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2v20M4.5 7l15 10M19.5 7l-15 10"/>
+            <path d="M5 12h14M12 5l2 2M12 5l-2 2M12 19l2-2M12 19l-2-2"/>
+          </svg>
+        </div>
+        <h3>Service Freezer</h3>
+        <p class="muted">Perbaikan freezer box, showcase, chest freezer untuk rumah dan komersial</p>
+        <ul class="service-list">
+          <li><span class="dot"></span>Ganti Kompressor</li>
+          <li><span class="dot"></span>Service Kondensor</li>
+          <li><span class="dot"></span>Perbaikan Kabel</li>
+          <li><span class="dot"></span>Maintenance Rutin</li>
+        </ul>
+        <a class="btn btn--paper" href="https://wa.me/6282129837460">Konsultasi Sekarang</a>
+      </article>
+
+      <!-- ========== CARD: Mesin Cuci ========== -->
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="7"/>
+            <path d="M6 7h12M8 4h3M13 4h3"/>
+          </svg>
+        </div>
+        <h3>Service Mesin Cuci</h3>
+        <p class="muted">Top load & front load: tidak berputar, bocor, error kode</p>
+        <ul class="service-list">
+          <li><span class="dot"></span>Ganti Dinamo/As</li>
+          <li><span class="dot"></span>Perbaikan Modul</li>
+          <li><span class="dot"></span>Service Pompa & Selang</li>
+        </ul>
+        <a class="btn btn--paper" href="https://wa.me/6282129837460">Konsultasi Sekarang</a>
+      </article>
+
+      <!-- ========== CARD: Microwave ========== -->
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="6" width="18" height="12" rx="2"/>
+            <path d="M7 10h6M7 14h4M17 10v4"/>
+          </svg>
+        </div>
+        <h3>Service Microwave</h3>
+        <p class="muted">Perbaikan magnetron, pintu, saklar, dan panel kontrol</p>
+        <ul class="service-list">
+          <li><span class="dot"></span>Ganti Magnetron</li>
+          <li><span class="dot"></span>Perbaikan Pintu & Saklar</li>
+          <li><span class="dot"></span>Kalibrasi Pemanasan</li>
+        </ul>
+        <a class="btn btn--paper" href="https://wa.me/6282129837460">Konsultasi Sekarang</a>
+      </article>
+
+      <!-- ========== CARD: Elektronik Lainnya ========== -->
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 3a6 6 0 0 1-9 7l-8 8a2 2 0 0 1-3-3l8-8a6 6 0 0 1 7-9z"/>
+          </svg>
+        </div>
+        <h3>Elektronik Lainnya</h3>
+        <p class="muted">TV, dispenser, kompor listrik, dan perangkat elektronik lain</p>
+        <ul class="service-list">
+          <li><span class="dot"></span>Diagnosa & Estimasi</li>
+          <li><span class="dot"></span>Penggantian Suku Cadang</li>
+          <li><span class="dot"></span>Garansi Pekerjaan</li>
+        </ul>
+        <a class="btn btn--paper" href="https://wa.me/6282129837460">Konsultasi Sekarang</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TENTANG (Versi 2) ===== -->
+<section id="tentang" class="section aboutv2" aria-labelledby="aboutv2-title">
+  <div class="container aboutv2__grid">
+    <!-- KIRI -->
+    <div class="aboutv2__left">
+      <span class="pill">Tentang Kami</span>
+      <h2 id="aboutv2-title" class="aboutv2__title">
+        Teknisi Ahli Elektronik <br />Rumah Tangga
+      </h2>
+      <p class="aboutv2__lead">
+        CV Aditya Teknik adalah spesialis service peralatan elektronik rumah tangga
+        dengan teknisi bersertifikat dan pengalaman lebih dari 10 tahun. Kami menangani
+        AC, kulkas, freezer, mesin cuci, microwave dan elektronik rumah tangga lainnya
+        dengan garansi resmi.
+      </p>
+
+      <ul class="aboutv2__list">
+        <li><span class="ck"></span>Teknisi bersertifikat khusus elektronik rumah tangga</li>
+        <li><span class="ck"></span>Garansi service hingga 6 bulan</li>
+        <li><span class="ck"></span>Spare part original untuk semua merek</li>
+        <li><span class="ck"></span>Layanan panggilan ke rumah tersedia</li>
+        <li><span class="ck"></span>Estimasi biaya transparan</li>
+        <li><span class="ck"></span>Maintenance berkala untuk perawatan optimal</li>
+      </ul>
+    </div>
+
+    <!-- KANAN: STAT CARDS -->
+    <div class="aboutv2__right">
+      <article class="statcard">
+        <div class="statcard__icon">
+          <!-- people -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3"/><path d="M4 20a8 8 0 0 1 16 0"/></svg>
+        </div>
+        <div class="statcard__value" data-target="3000" data-suffix="+">0</div>
+        <div class="statcard__label">Pelanggan Puas</div>
+      </article>
+
+      <article class="statcard">
+        <div class="statcard__icon">
+          <!-- medal -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M8 12l-3 8 7-4 7 4-3-8"/></svg>
+        </div>
+        <div class="statcard__value" data-target="98" data-suffix="%">0</div>
+        <div class="statcard__label">Success Rate</div>
+      </article>
+
+      <article class="statcard">
+        <div class="statcard__icon">
+          <!-- clock -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        </div>
+        <div class="statcard__value">24/7</div>
+        <div class="statcard__label">Layanan Tersedia</div>
+      </article>
+
+      <article class="statcard">
+        <div class="statcard__icon">
+          <!-- check badge -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 12l2 2 4-4"/></svg>
+        </div>
+        <div class="statcard__value" data-target="10" data-suffix=" Tahun">0</div>
+        <div class="statcard__label">Pengalaman</div>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- ===== TESTIMONI (Carousel) ===== -->
+<section id="testimoni" class="section testi" aria-labelledby="testi-title">
+  <div class="container">
+    <h2 id="testi-title" class="section__title">Testimoni Pelanggan</h2>
+    <p class="section__lead">Apa kata mereka tentang layanan CV AdityaTeknik</p>
+
+    <div class="slider" data-slider="testi" aria-roledescription="carousel">
+      <div class="slider-track" role="group" aria-live="polite">
+        <!-- Slide 1 -->
+        <article class="t-card">
+          <header class="t-head">
+            <div class="t-avatar" aria-hidden="true">FA</div>
+            <div class="t-id">
+              <strong>Faiz Rizqi</strong>
+              <span>Bekasi • Service AC</span>
+            </div>
+            <div class="t-stars" aria-label="Rating 5 dari 5">
+              <svg viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg>
+            </div>
+          </header>
+          <p class="t-quote">Teknisi cepat datang dan rapi. AC kembali dingin, biaya sesuai estimasi & dapat garansi. Rekomendasi!</p>
+        </article>
+
+        <!-- Slide 2 -->
+        <article class="t-card">
+          <header class="t-head">
+            <div class="t-avatar" aria-hidden="true">AN</div>
+            <div class="t-id">
+              <strong>Anisa Putri</strong>
+              <span>Tangerang • Kulkas</span>
+            </div>
+            <div class="t-stars" aria-label="Rating 4 dari 5">
+              <svg viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg>
+              <svg class="dim" viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg>
+            </div>
+          </header>
+          <p class="t-quote">Kulkas sempat tidak dingin, ditangani profesional & dicek menyeluruh. Pelayanan ramah, info jelas.</p>
+        </article>
+
+        <!-- Slide 3 -->
+        <article class="t-card">
+          <header class="t-head">
+            <div class="t-avatar" aria-hidden="true">RD</div>
+            <div class="t-id">
+              <strong>Rendi Darmawan</strong>
+              <span>Jakarta • Mesin Cuci</span>
+            </div>
+            <div class="t-stars" aria-label="Rating 5 dari 5">
+              <svg viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg>
+            </div>
+          </header>
+          <p class="t-quote">Selesai dalam sehari, harga masuk akal, dikasih tips perawatan. Next kalau ada masalah pasti panggil lagi.</p>
+        </article>
+
+        <!-- Slide 4 (opsional) -->
+        <article class="t-card">
+          <header class="t-head">
+            <div class="t-avatar" aria-hidden="true">SM</div>
+            <div class="t-id">
+              <strong>Siti Maulida</strong>
+              <span>Depok • Freezer</span>
+            </div>
+            <div class="t-stars" aria-label="Rating 5 dari 5">
+              <svg viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg>
+            </div>
+          </header>
+          <p class="t-quote">Freezer toko normal lagi. Respon cepat & teknisi komunikatif. Terima kasih!</p>
+        </article>
+      </div>
+
+      <!-- Controls -->
+      <button class="slider-btn prev" aria-label="Sebelumnya">‹</button>
+      <button class="slider-btn next" aria-label="Berikutnya">›</button>
+      <div class="slider-dots" role="tablist" aria-label="Slide indikator"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HUBUNGI KAMI ===== -->
+<section id="kontak" class="section contact" aria-labelledby="contact-title">
+  <div class="container contact__grid">
+    <!-- Info kiri -->
+    <div class="contact__info">
+      <h2 id="contact-title" class="section__title">Hubungi Kami</h2>
+      <p class="section__lead">Ada pertanyaan atau ingin booking teknisi? Silakan pilih metode tercepat di bawah ini.</p>
+
+      <div class="contact__quick">
+        <a class="btn btn--primary" href="https://wa.me/6282129837460?text=Halo%20CV%20AdityaTeknik%2C%20saya%20ingin%20konsultasi." target="_blank" rel="noopener">
+          <!-- WA icon -->
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 3a10 10 0 0 0-17 10L2 22l9-1a10 10 0 0 0 9-18zM8 9c0 4 4 8 8 8 1 0 2-1 2-2l-2-1-2 1-4-4 1-2-1-2c-1 0-2 1-2 2z" fill="#fff"/></svg>
+          WhatsApp
+        </a>
+        <a class="btn btn--paper" href="tel:+6282129837460">
+          <!-- phone -->
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16.5a4.5 4.5 0 0 1-4.5 4.5h-.9A9.9 9.9 0 0 1 7 15l-4 6 1.2-3A10 10 0 1 1 21 16.5z" fill="currentColor"/></svg>
+          Telepon
+        </a>
+        <a class="btn btn--paper" href="mailto:faizrizqi0192@gmail.com">
+          <!-- mail -->
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm0 2l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          Email
+        </a>
+      </div>
+
+      <ul class="contact__list">
+        <li>
+          <span class="ci ci-pin"></span>
+          <div><strong>Alamat</strong><br/>Jabodetabek (datang ke lokasi pelanggan)</div>
+        </li>
+        <li>
+          <span class="ci ci-time"></span>
+          <div><strong>Jam Layanan</strong><br/>24/7 (Booking jadwal fleksibel)</div>
+        </li>
+        <li>
+          <span class="ci ci-shield"></span>
+          <div><strong>Garansi</strong><br/>Hingga 6 bulan untuk setiap perbaikan</div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Form kanan -->
+    <form id="contactForm" class="contact__form" autocomplete="on">
+      <h3 class="contact__form-title">Form Konsultasi Cepat</h3>
+      <div class="form-row">
+        <label>Nama Lengkap
+          <input type="text" name="nama" required placeholder="Nama Anda" />
+        </label>
+        <label>No. WhatsApp / Telepon
+          <input type="tel" name="telp" required inputmode="tel" placeholder="08xxxxxxxxxx" />
+        </label>
+      </div>
+
+      <div class="form-row">
+        <label>Layanan
+          <select name="layanan">
+            <option>Service AC</option>
+            <option>Service Kulkas</option>
+            <option>Service Freezer</option>
+            <option>Service Mesin Cuci</option>
+            <option>Service Microwave</option>
+            <option>Lainnya</option>
+          </select>
+        </label>
+        <label>Alamat Lengkap
+          <input type="text" name="kota" placeholder="Contoh: BSD Serpong Utara Blok 0/0 Tangsel" />
+        </label>
+      </div>
+
+      <label>Pesan / Keluhan
+        <textarea name="pesan" rows="4" placeholder="Tuliskan keluhan singkat, merek & tipe (jika ada)"></textarea>
+      </label>
+
+      <div class="form-actions">
+        <button type="submit" class="btn btn--primary">Kirim via WhatsApp</button>
+        <button type="button" id="btnEmail" class="btn btn--paper">Kirim via Email</button>
+      </div>
+
+      <p class="contact__note">Dengan mengirim pesan, Anda setuju dihubungi oleh tim kami untuk proses penjadwalan.</p>
+    </form>
+  </div>
+</section>
+
+
+<script>
+  const topbar = document.querySelector('[data-topbar]');
+  const btn = document.querySelector('.nav-toggle');
+  btn?.addEventListener('click', () => {
+    const open = topbar.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { topbar.classList.remove('open'); btn.setAttribute('aria-expanded','false'); }
+  });
+</script>
+
+<script>
+(() => {
+  const prefersReduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const values = document.querySelectorAll('.statcard__value[data-target]');
+  if (!values.length) return;
+
+  function easeOutCubic(t){ return 1 - Math.pow(1 - t, 3); }
+
+  function animateValue(el){
+    const target = Number(el.getAttribute('data-target')) || 0;
+    const suffix = el.getAttribute('data-suffix') || '';
+    const duration = Math.min(1800, Math.max(900, target > 2000 ? 1600 : 1200));
+    const start = performance.now();
+
+    if (prefersReduce) {
+      el.textContent = target.toLocaleString('id-ID') + suffix;
+      return;
+    }
+
+    function frame(now){
+      const t = Math.min(1, (now - start) / duration);
+      const eased = easeOutCubic(t);
+      const val = Math.round(target * eased);
+      el.textContent = val.toLocaleString('id-ID') + suffix;
+      if (t < 1) requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
+
+  // Jalankan sekali saat section terlihat
+  const aboutSection = document.querySelector('#tentang, .aboutv2, .about');
+  const run = () => values.forEach(animateValue);
+
+  if ('IntersectionObserver' in window && aboutSection){
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting){
+          run();
+          io.disconnect(); // cukup sekali
+        }
+      });
+    }, { root: null, threshold: 0.35 });
+    io.observe(aboutSection);
+  } else {
+    // fallback
+    run();
+  }
+})();
+</script>
+<script>
+(() => {
+  const root = document.querySelector('[data-slider="testi"]');
+  if (!root) return;
+  const track = root.querySelector('.slider-track');
+  const slides = Array.from(track.children);
+  const btnPrev = root.querySelector('.prev');
+  const btnNext = root.querySelector('.next');
+  const dotsWrap = root.querySelector('.slider-dots');
+
+  let perView = 1, index = 0, pages = 1, timer = null;
+  const prefersReduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function computePerView(){
+    const w = root.clientWidth;
+    if (w >= 1024) return 3;
+    if (w >= 640) return 2;
+    return 1;
+  }
+  function layout(){
+    perView = computePerView();
+    pages = Math.max(1, Math.ceil(slides.length / perView));
+    // set width via CSS flex-basis (already), just update transform & dots
+    goTo(Math.min(index, pages - 1), true);
+    buildDots();
+  }
+
+  function goTo(i, skipAnim=false){
+    index = (i + pages) % pages;
+    const slideWidth = slides[0].getBoundingClientRect().width + 20; // +margin (10px x 2)
+    const x = index * slideWidth * perView;
+    track.style.transition = skipAnim || prefersReduce ? 'none' : 'transform .35s ease';
+    track.style.transform = `translateX(${-x}px)`;
+    updateDots();
+  }
+
+  function buildDots(){
+    dotsWrap.innerHTML = '';
+    for (let i=0;i<pages;i++){
+      const b = document.createElement('button');
+      b.type='button';
+      b.setAttribute('role','tab');
+      b.setAttribute('aria-selected', i===index ? 'true':'false');
+      b.addEventListener('click', ()=> goTo(i));
+      dotsWrap.appendChild(b);
+    }
+  }
+  function updateDots(){
+    dotsWrap.querySelectorAll('button').forEach((b,i)=>{
+      b.setAttribute('aria-selected', i===index ? 'true':'false');
+    });
+  }
+
+  function next(){ goTo(index+1); }
+  function prev(){ goTo(index-1); }
+
+  btnNext.addEventListener('click', next);
+  btnPrev.addEventListener('click', prev);
+  window.addEventListener('resize', () => { clearTimeout(root._rz); root._rz = setTimeout(layout, 120); });
+
+  // Auto-play
+  function play(){ if (prefersReduce) return; stop(); timer = setInterval(next, 4500); }
+  function stop(){ if (timer) clearInterval(timer); timer = null; }
+  root.addEventListener('mouseenter', stop);
+  root.addEventListener('mouseleave', play);
+  root.addEventListener('focusin', stop);
+  root.addEventListener('focusout', play);
+
+  // Swipe (touch)
+  let startX=0, dx=0, touching=false;
+  root.addEventListener('touchstart', e=>{ touching=true; startX = e.touches[0].clientX; dx=0; stop(); }, {passive:true});
+  root.addEventListener('touchmove', e=>{ if(!touching) return; dx = e.touches[0].clientX - startX; }, {passive:true});
+  root.addEventListener('touchend', ()=>{ 
+    touching=false; 
+    if (Math.abs(dx) > 40){ dx<0 ? next() : prev(); }
+    play();
+  });
+
+  // init
+  layout(); play();
+})();
+</script>
+<script>
+/* GANTI KE NOMOR WA ANDA (format internasional tanpa 0) */
+const WA_NUMBER = "6282129837460";
+
+const form = document.getElementById('contactForm');
+const btnEmail = document.getElementById('btnEmail');
+
+function cleanPhone(v){ return (v||"").replace(/[^\d+]/g,""); }
+
+function buildMessage(fd){
+  const nama   = (fd.get('nama')||'').trim();
+  const telp   = cleanPhone(fd.get('telp'));
+  const layanan= fd.get('layanan')||'';
+  const kota   = (fd.get('kota')||'').trim();
+  const pesan  = (fd.get('pesan')||'').trim();
+  return `Halo CV AdityaTeknik,
+Saya *${nama || '-'}* (${telp || '-'}).
+Layanan: *${layanan}*
+Lokasi: ${kota || '-'}
+Pesan: ${pesan || '-'}
+Mohon info jadwal & estimasi. Terima kasih.`;
+}
+
+form?.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const fd = new FormData(form);
+  const text = buildMessage(fd);
+  const url = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`;
+  // Gunakan 1 navigasi agar tidak diblok pop-up
+  window.location.href = url;
+});
+
+btnEmail?.addEventListener('click', () => {
+  const fd = new FormData(form);
+  const subject = "Konsultasi Service - CV AdityaTeknik";
+  const body = buildMessage(fd).replace(/\*/g,''); // email tidak butuh bold
+  window.location.href = `mailto:cs@adityateknik.id?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+});
+</script>
+
+<script>
+document.getElementById('contactForm')?.addEventListener('submit', function(e){
+  e.preventDefault();
+  const f = new FormData(this);
+  const nama = f.get('nama')?.toString().trim() || '';
+  const telp = f.get('telp')?.toString().trim() || '';
+  const layanan = f.get('layanan')?.toString() || '';
+  const kota = f.get('kota')?.toString().trim() || '';
+  const pesan = f.get('pesan')?.toString().trim() || '';
+  const to = '6282129837460'; // GANTI ke nomor WA Anda (tanpa 0)
+  const text =
+`Halo CV AdityaTeknik,
+Saya *${nama}* (${telp}).
+Layanan: *${layanan}*
+Lokasi: ${kota || '-'}
+Pesan: ${pesan || '-'}
+Mohon info jadwal & estimasi. Terima kasih.`;
+  const url = 'https://wa.me/6282129837460' + to + '?text=' + encodeURIComponent(text);
+  window.open(url, '_blank');
+});
+
+
+document.getElementById('btnEmail')?.addEventListener('click', () => {
+  const f = new FormData(document.getElementById('contactForm'));
+  const subject = 'Konsultasi Service - CV AdityaTeknik';
+  const body =
+`Nama: ${f.get('nama') || '-'}
+Telepon: ${f.get('telp') || '-'}
+Layanan: ${f.get('layanan') || '-'}
+Kota: ${f.get('kota') || '-'}
+Pesan: ${f.get('pesan') || '-'}`;
+  window.location.href = 'mailto:faizrizqi0192@gmail.com?subject='
+    + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+});
+</script>
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer" id="footer">
+  <div class="container container--pad footer__top">
+    <!-- Brand & rating -->
+    <div class="footer__brand">
+      <h3 class="footer__logo">
+        <span class="cv">CV</span> <span class="brand">Aditya</span><span class="dark">Teknik</span>
+      </h3>
+      <p class="footer__desc">
+        Spesialis service elektronik rumah tangga terpercaya dengan pengalaman lebih dari 10 tahun.
+      </p>
+      <div class="footer__rating" aria-label="Rating 5 dari 5 berdasarkan 1000+ ulasan">
+        <div class="stars">
+          <svg viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg>
+          <svg viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg>
+          <svg viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg>
+          <svg viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg>
+          <svg viewBox="0 0 20 20"><path d="M10 1.6l2.3 4.7 5.2.8-3.8 3.7.9 5.2L10 13.8 5.4 16l.9-5.2L2.5 7.1l5.2-.8L10 1.6z"/></svg>
+        </div>
+        <span>Rating 4.8 dari 1000+ review</span>
+      </div>
+    </div>
+
+    <!-- Layanan -->
+    <nav class="footer__col">
+      <h4>Layanan Utama</h4>
+      <ul class="footer__list">
+        <li><a href="#layanan">Service AC</a></li>
+        <li><a href="#layanan">Service Kulkas</a></li>
+        <li><a href="#layanan">Service Mesin Cuci</a></li>
+        <li><a href="#layanan">Service Microwave</a></li>
+        <li><a href="#layanan">Service Freezer</a></li>
+        <li><a href="#layanan">Elektronik Lainnya</a></li>
+      </ul>
+    </nav>
+
+    <!-- Area -->
+    <nav class="footer__col">
+      <h4>Area Layanan</h4>
+      <ul class="footer__list">
+        <li>Jakarta</li>
+        <li>Bogor</li>
+        <li>Depok</li>
+        <li>Tangerang</li>
+        <li>Bekasi</li>
+        <li>Sekitarnya</li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="footer__divider"></div>
+
+  <div class="footer__bottom">
+    <div class="container container--pad">
+      <p class="copyright">
+        © <span id="year"></span> CV AdityaTeknik. Semua hak dilindungi undang-undang.
+      </p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
+
